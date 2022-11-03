@@ -18,7 +18,7 @@ Behaviours tell the enemy what to do at a given time:
 
 Each enemy has Health, Movement and Animator components.
 
-# Bat Enemy
+### Bat Enemy
 
 Patrol until the player is seen, then start chasing. It has damage on collision.
 
@@ -26,7 +26,7 @@ It has 3 animation states: normal, chasing (activated when player is seen), and 
 
 ![Bat_Sprite_Sheet](https://user-images.githubusercontent.com/67867765/199741196-06809c42-34da-43a5-a3a2-b97967ba2f04.png)
 
-# Fire Elemental Enemy
+### Fire Elemental Enemy
 
 Patrol until the player is seen, then start chasing and shooting when in range. It has damage on collision and shooting scripts.
 

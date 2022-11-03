@@ -1,1 +1,8 @@
-Welcome to the PROG_JOC wiki!
+# PROG_JOC
+
+2d topdown shooter with multiple enemies and weapon modifiers
+
+### Chapters
+
+- [[Contributing]]
+- [[Enemies]]

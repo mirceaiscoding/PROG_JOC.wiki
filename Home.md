@@ -6,3 +6,4 @@
 
 - [[Contributing]]
 - [[Enemies]]
+- [[Powerups]]

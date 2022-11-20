@@ -7,7 +7,7 @@
 
 # Gun Modifiers 
 ## Triple Shot
-* the gun fires 3 bullets at the same time instead of just 1
+* the gun fires 3 bullets in a cone at the same time instead of just 1
 * we increase the BulletsFired by 2
 * the bullets have a certain degree between them (BulletSpread), so they fire in a cone
 * when the gun fires we check how many bullets it has to fire, and when we instantiate a bullet we rotate then move it in that direction

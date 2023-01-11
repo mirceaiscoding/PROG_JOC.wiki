@@ -7,3 +7,4 @@
 - [[Contributing]]
 - [[Enemies]]
 - [[Powerups]]
+- [[Shop Items]]

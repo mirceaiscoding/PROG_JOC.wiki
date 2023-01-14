@@ -24,6 +24,8 @@ Patrol until the player is seen, then start chasing. It has damage on collision.
 
 It has 3 animation states: normal, chasing (activated when player is seen), and dead.
 
+<b>! Bat enemies can fly over objects (tables, chests, etc) so they have a special a* graph</b>
+
 ![Bat_Sprite_Sheet](https://user-images.githubusercontent.com/67867765/199741196-06809c42-34da-43a5-a3a2-b97967ba2f04.png)
 
 ### Fire Elemental Enemy

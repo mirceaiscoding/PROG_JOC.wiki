@@ -5,6 +5,7 @@
 ### Chapters
 
 - [[Contributing]]
+- [[Player]]
 - [[Enemies]]
 - [[Powerups]]
 - [[Shop Items]]

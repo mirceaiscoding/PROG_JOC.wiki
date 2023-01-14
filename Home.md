@@ -8,3 +8,4 @@
 - [[Enemies]]
 - [[Powerups]]
 - [[Shop Items]]
+- [[Chests]]
